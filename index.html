@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BMI Calculator</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚖</span>
+                BMI Calculator
+            </a>
+
+            <span class="nav-label">Health Tool</span>
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <section class="calculator-card">
+
+            <div class="header">
+
+                <div class="icon">⚖️</div>
+
+                <span class="eyebrow">HEALTH & FITNESS</span>
+                <h1>BMI Calculator</h1>
+
+                <p>Enter your height and weight to calculate your Body Mass Index.</p>
+
+            </div>
+
+
+            <form id="bmi-form">
+
+                <div class="input-group">
+
+                    <label for="height">Height</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="height" placeholder="170" min="50" max="300" step="0.1" required>
+                        <span>cm</span>
+                    </div>
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="weight">Weight</label>
+                    <div class="input-wrapper">
+                        <input type="number" id="weight" placeholder="65" min="10" max="500" step="0.1" required>
+                        <span>kg</span>
+                    </div>
+                </div>
+
+
+                <div class="button-group">
+
+                    <button type="submit" class="calculate-btn">Calculate BMI →</button>
+                    <button type="button" id="reset-btn" class="reset-btn">Reset</button>
+
+                </div>
+
+                <div
+                    id="results"
+                    class="results"
+                ></div>
+
+            </form>
+
+
+            <!-- BMI Guide -->
+            <section class="weight-guide">
+
+                <div class="guide-heading">
+                    <h2>BMI Categories</h2>
+                    <span>kg/m²</span>
+                </div>
+
+
+                <div class="guide-item underweight">
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Underweight</strong>
+                        <p>Below 18.5</p>
+                    </div>
+                </div>
+
+
+                <div class="guide-item normal">
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Normal Weight</strong>
+                        <p>18.5 – 24.9</p>
+                    </div>
+                </div>
+
+
+                <div class="guide-item overweight">
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Overweight</strong>
+                        <p>25.0 – 29.9</p>
+                    </div>
+                </div>
+
+
+                <div class="guide-item obese">
+                    <span class="dot"></span>
+                    <div>
+                        <strong>Obese</strong>
+                        <p>30.0 and above</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <p class="disclaimer">
+                BMI is a general screening measure and does not
+                replace professional medical advice.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="BMI_cal.js"></script>
+
+</body>
+</html>
